@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Tip calculator app</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<main class="main">
+     
+  <div class="content-container">
+    
+    <div class="logo-container">
+      <img src="./images/logo.svg" alt="splitter logo">
+    </div>
+    
+    <div class="card">
+    <div class="card__input">
+      <div class="card__amount">
+        <label class="label-styling" for="amount">Bill</label>
+        <input class="input-styling" type="text" id="amount" placeholder="0">
+      </div>
+
+      <fieldset class="selector__container">
+        <label for="selector__btn" class="label-styling">Select Tip %</label>
+        <div class="selector__grid-container">
+          <button class="selector__btn" value="5">5%</button>
+          <button class="selector__btn" value="10">10%</button>
+          <button class="selector__btn" value="15">15%</button>
+          <button class="selector__btn" value="25">25%</button>
+          <button class="selector__btn" value="50">50%</button>
+          <input  class="selector__custom input-styling" type="number" placeholder="Custom" id = 'custom''></input>
+        </div>
+      </fieldset>
+
+      <div class="participant-count__container">
+        <label for="participant-count" class=" label-styling">
+          Number of People 
+          <span class="participant-count__error">Can't be zero</span>
+        </label>
+        <input type="number" class="participant-count__input input-styling" placeholder="0" id="participant-count">
+      </div>
+    </div>
+
+    <div class="card__display">
+        <div class="display-container">
+          <div class="display__text">
+            <h2>Tip Amount</h2>
+            <p>/ person</p>
+          </div>
+          <p class="display__value">0.00</p>
+        </div>
+
+       <div class="display-container">
+          <div class="display__text">
+            <h2>Total</h2>
+            <p>/ person</p>
+          </div>
+          <p class="display__total-value">0.00</p>
+        </div>
+       
+        <button class="reset-btn">Reset</button>
+    </div>
+  </div>
+
+</div>
+
+</main>
+<script src="./app.js"></script>
+</body>
+</html>
